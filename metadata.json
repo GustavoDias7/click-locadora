@@ -1,0 +1,5 @@
+{
+  "name": "Click Locadora",
+  "description": "A responsive e-commerce site for renting audio-visual equipment, inspired by movlocadora.com.br. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
